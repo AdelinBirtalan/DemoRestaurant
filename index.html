@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Vatra Moldovei — Restaurant Tradițional Românesc, Bacău</title>
+<meta name="description" content="La Vatra Moldovei — bucătărie tradițională moldovenească în inima Bacăului. Sarmale, mămăligă, tochitură și ospitalitate românească autentică.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HEADER / NAV ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#acasa" class="logo" aria-label="La Vatra Moldovei — pagina principală">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="38" height="38">
+          <path d="M24 4 L40 14 V34 L24 44 L8 34 V14 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M24 12 L33 18 V30 L24 36 L15 30 V18 Z" fill="currentColor" opacity="0.15"/>
+          <path d="M24 16 V32 M16 24 H32" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+      </span>
+      <span class="logo-text">La Vatra <em>Moldovei</em></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navigare principală">
+      <ul class="nav-list">
+        <li><a href="#acasa" class="nav-link active">Acasă</a></li>
+        <li><a href="#meniu" class="nav-link">Meniu</a></li>
+        <li><a href="#despre" class="nav-link">Despre Noi</a></li>
+        <li><a href="#galerie" class="nav-link">Galerie</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="#contact" class="btn btn-outline nav-cta">Rezervă o masă</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Deschide meniul de navigare" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="acasa">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1920&auto=format&fit=crop" alt="Masă tradițională românească cu mâncare de casă, servită într-un cadru rustic" loading="eager">
+    <div class="hero-overlay"></div>
+  </div>
+
+  <div class="hero-content container">
+    <p class="eyebrow reveal">Ospitalitate moldovenească din 1998</p>
+    <h1 class="hero-title reveal">Bine ați venit la <span>La Vatra Moldovei</span></h1>
+    <p class="hero-subtitle reveal">Gust autentic românesc în inima Bacăului</p>
+    <div class="hero-actions reveal">
+      <a href="#meniu" class="btn btn-primary" id="heroCta">Vezi Meniul</a>
+      <a href="#despre" class="btn btn-ghost-light">Povestea noastră</a>
+    </div>
+  </div>
+
+
+  <a href="#meniu" class="scroll-cue" aria-label="Derulează la secțiunea meniu">
+    <span></span>
+  </a>
+</section>
+
+
+
+
+<!-- ===== MENIU ===== -->
+<section class="menu-section" id="meniu">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">Bucate de casă</p>
+      <h2>Preparate tradiționale</h2>
+      <p class="section-lead">Rețete moștenite din bunici, gătite cu ingrediente proaspete din podgoriile și gospodăriile Moldovei.</p>
+    </header>
+
+    <div class="menu-grid">
+
+      <article class="menu-card reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=900&auto=format&fit=crop" alt="Sarmale cu mămăligă, servite cu smântână" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Sarmale cu mămăligă</h3>
+            <span class="price">38 RON</span>
+          </div>
+          <p>Foi de varză murată umplute cu carne tocată și afumătură, gătite lent, alături de mămăligă aurie și smântână de la fermă.</p>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=900&auto=format&fit=crop" alt="Tochitură moldovenească cu mămăligă și ou ochi" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Tochitură moldovenească</h3>
+            <span class="price">42 RON</span>
+          </div>
+          <p>Amestec bogat de carne de porc gătită în sos propriu, servită cu mămăligă, brânză de burduf și ou ochi.</p>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=900&auto=format&fit=crop" alt="Ciorbă de burtă cu smântână și ardei iute" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Ciorbă de burtă</h3>
+            <span class="price">28 RON</span>
+          </div>
+          <p>Ciorbă cremoasă, acrită cu oțet și usturoi, gătită după rețeta clasică, servită cu smântână și ardei iute.</p>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?q=80&w=900&auto=format&fit=crop" alt="Mititei la grătar cu muștar și pâine" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Mititei cu muștar</h3>
+            <span class="price">32 RON</span>
+          </div>
+          <p>Mici frământați manual zilnic, la grătarul cu cărbuni, serviți cu muștar de casă și pâine proaspătă.</p>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=900&auto=format&fit=crop" alt="Papanași cu smântână și dulceață de afine" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Papanași</h3>
+            <span class="price">24 RON</span>
+          </div>
+          <p>Gogoși pufoase din brânză dulce, prăjite și înecate în smântână groasă și dulceață de afine de pădure.</p>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-card-img">
+<img src="https://images.unsplash.com/photo-1559811814-e2c57b5e69df?q=80&w=900&auto=format&fit=crop" alt="Cozonac tradițional românesc feliat" loading="lazy">        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Cozonac</h3>
+            <span class="price">18 RON</span>
+          </div>
+          <p>Cozonac pufos cu nucă, cacao și rahat, copt după rețeta de familie, transmisă din generație în generație.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="menu-note reveal">Meniul complet, inclusiv preparate de post și opțiuni vegetariene, este disponibil la restaurant.</p>
+  </div>
+</section>
+
+<!-- ===== DESPRE NOI ===== -->
+<section class="about-section" id="despre">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?q=80&w=1000&auto=format&fit=crop" alt="Interiorul rustic al restaurantului, cu mese din lemn și decorațiuni tradiționale">
+      <div class="about-media-badge">
+        <span class="badge-number">25+</span>
+        <span class="badge-text">ani de tradiție&nbsp;în Bacău</span>
+      </div>
+    </div>
+
+    <div class="about-content reveal">
+      <p class="eyebrow">Despre noi</p>
+      <h2>O vatră de familie, deschisă tuturor</h2>
+      <p>La Vatra Moldovei a pornit în 1998 de la cuptorul de pâine al bunicii Eugenia, în curtea casei din marginea Bacăului. Astăzi continuăm aceeași poveste: mâncare gătită încet, cu răbdare, exact cum se făcea la sat duminica.</p>
+      <p>Legumele, carnea și brânzeturile vin săptămânal de la producători locali din satele Moldovei — de la stâna din Pângărați și via din Cotnari, până la ferma de păsări din Hemeiuș. Nimic congelat, nimic grăbit.</p>
+
+      <ul class="about-points">
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 12 L9 18 L21 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Rețete de familie, nealterate de generații</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 12 L9 18 L21 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Ingrediente proaspete, din gospodării locale</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 12 L9 18 L21 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Ospitalitate caldă, ca la bunici acasă</span>
+        </li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary">Hai pe la noi</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== GALERIE ===== -->
+<section class="gallery-section" id="galerie">
+  <div class="container">
+    <header class="section-head reveal light">
+      <p class="eyebrow">Atmosferă</p>
+      <h2>Galerie</h2>
+      <p class="section-lead">O privire în bucătăria, sala și sufletul restaurantului nostru.</p>
+    </header>
+
+    <div class="gallery-grid">
+      <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1400&auto=format&fit=crop" data-caption="Sala principală, decorată cu țesături tradiționale">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=700&auto=format&fit=crop" alt="Sala principală a restaurantului" loading="lazy">
+      </button>
+      <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1400&auto=format&fit=crop" data-caption="Preparate tradiționale gata de servire">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=700&auto=format&fit=crop" alt="Platou cu preparate tradiționale" loading="lazy">
+      </button>
+      <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1400&auto=format&fit=crop" data-caption="Decorațiuni populare moldovenești">
+        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=700&auto=format&fit=crop" alt="Decorațiuni tradiționale pe pereți" loading="lazy">
+      </button>
+      <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=1400&auto=format&fit=crop" data-caption="Mese pregătite pentru oaspeți">
+        <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=700&auto=format&fit=crop" alt="Mese aranjate elegant" loading="lazy">
+      </button>
+      <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1400&auto=format&fit=crop" data-caption="Atmosferă caldă, seara la restaurant">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=700&auto=format&fit=crop" alt="Atmosfera serii la restaurant" loading="lazy">
+      </button>
+      <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=1400&auto=format&fit=crop" data-caption="Bucătăria, acolo unde se naște povestea">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=700&auto=format&fit=crop" alt="Bucătăria restaurantului" loading="lazy">
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact-section" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <p class="eyebrow">Hai la masă</p>
+      <h2>Contact &amp; rezervări</h2>
+      <p class="section-lead">Te așteptăm cu o masă caldă, indiferent dacă vii pentru prânz, o cină în familie sau un eveniment.</p>
+
+      <ul class="contact-list">
+        <li>
+          <a href="tel:+40234123456" class="contact-link">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1L6.6 10.8z" fill="currentColor"/></svg>
+            </span>
+            <span>
+              <strong>Telefon</strong>
+              +40 234 123 456
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:contact@lavatramoldovei.ro" class="contact-link">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 6h18a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V7a1 1 0 011-1z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 7l9.5 7 9.5-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>
+              <strong>Email</strong>
+              contact@lavatramoldovei.ro
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://wa.me/40234123456?text=Bună!%20Aș%20dori%20să%20fac%20o%20rezervare." target="_blank" rel="noopener" class="contact-link">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 8c.2-.5.6-.5.9-.5.3 0 .5 0 .7.5.2.5.7 1.7.8 1.8.1.2.1.4 0 .6-.1.2-.2.3-.4.5-.2.2-.4.4-.2.7.2.4 1 1.5 2 2.3 1.3 1 1.7 1 2 1 .3 0 .8-.3 1-.6.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.1.5.2.5.4.1.2.1 1-.3 1.5-.4.5-1.5 1-2.4.9-.9-.1-3-1-4.4-2.6-1.4-1.6-2.3-3.3-2.4-3.4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.8-2z" fill="currentColor"/></svg>
+            </span>
+            <span>
+              <strong>WhatsApp</strong>
+              Contactează-ne pe WhatsApp
+            </span>
+          </a>
+        </li>
+        <li>
+          <div class="contact-link no-link">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 22s7-7.4 7-13a7 7 0 10-14 0c0 5.6 7 13 7 13z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" fill="currentColor"/></svg>
+            </span>
+            <span>
+              <strong>Adresă</strong>
+              Str. Mărășești nr. 12, Bacău, 600017
+            </span>
+          </div>
+        </li>
+      </ul>
+
+      <a href="https://wa.me/40234123456" target="_blank" rel="noopener" class="btn btn-whatsapp">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 8c.2-.5.6-.5.9-.5.3 0 .5 0 .7.5.2.5.7 1.7.8 1.8.1.2.1.4 0 .6-.1.2-.2.3-.4.5-.2.2-.4.4-.2.7.2.4 1 1.5 2 2.3 1.3 1 1.7 1 2 1 .3 0 .8-.3 1-.6.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.1.5.2.5.4.1.2.1 1-.3 1.5-.4.5-1.5 1-2.4.9-.9-.1-3-1-4.4-2.6-1.4-1.6-2.3-3.3-2.4-3.4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.8-2z" fill="currentColor"/></svg>
+        Contactează-ne pe WhatsApp
+      </a>
+    </div>
+
+    <div class="contact-card reveal">
+      <h3>Program</h3>
+      <ul class="hours-list">
+        <li><span>Luni – Vineri</span><span>12:00 – 22:00</span></li>
+        <li><span>Sâmbătă</span><span>12:00 – 23:00</span></li>
+        <li><span>Duminică</span><span>12:00 – 21:00</span></li>
+      </ul>
+
+      <div class="map-wrap">
+        <iframe
+          title="Locația restaurantului pe hartă"
+          src="https://www.google.com/maps?q=Bac%C4%83u%2C%20Rom%C3%A2nia&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="#acasa" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="34" height="34">
+            <path d="M24 4 L40 14 V34 L24 44 L8 34 V14 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M24 12 L33 18 V30 L24 36 L15 30 V18 Z" fill="currentColor" opacity="0.2"/>
+            <path d="M24 16 V32 M16 24 H32" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <span class="logo-text">La Vatra <em>Moldovei</em></span>
+      </a>
+      <p>Bucătărie tradițională moldovenească, gătită cu suflet în Bacău din 1998.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Navigare footer">
+      <h4>Navigare</h4>
+      <ul>
+        <li><a href="#acasa">Acasă</a></li>
+        <li><a href="#meniu">Meniu</a></li>
+        <li><a href="#despre">Despre Noi</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-social">
+      <h4>Urmărește-ne</h4>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook" class="social-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M14 9h3V5h-3c-2.2 0-4 1.8-4 4v2H7v4h3v8h4v-8h3l1-4h-4V9c0-.6.4-1 1-1z" fill="currentColor"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram" class="social-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+        </a>
+        <a href="https://wa.me/40234123456" aria-label="WhatsApp" class="social-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> La Vatra Moldovei. Toate drepturile rezervate. Făcut cu drag în Bacău.</p>
+  </div>
+</footer>
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vizualizare imagine" hidden>
+  <button class="lightbox-close" id="lightboxClose" aria-label="Închide imaginea">&times;</button>
+  <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Imaginea anterioară">&#10094;</button>
+  <figure class="lightbox-figure">
+    <img src="" alt="" id="lightboxImg">
+    <figcaption id="lightboxCaption"></figcaption>
+  </figure>
+  <button class="lightbox-nav next" id="lightboxNext" aria-label="Imaginea următoare">&#10095;</button>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" aria-label="Înapoi sus">
+  <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
